@@ -8,7 +8,7 @@ The goal of the project is to reduce the time required to search large numbers o
 
 ## Example Output
 
-![Example Output](images/job_ranking_example.png)
+![Example Output](job_ranking_example.png)
 
 ---
 
